@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Meu Financeiro Pessoal</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#111c2e;--line:#24334b;--text:#eef4ff;--muted:#9aabc3;--accent:#5b9cff;--green:#35c991}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#172b49 0,transparent 36%),var(--bg);color:var(--text);font:15px Inter,system-ui,Segoe UI,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px max(5vw,20px);border-bottom:1px solid var(--line)}
+.brand{font-weight:750;font-size:20px;letter-spacing:-.5px}.brand span{color:var(--accent)}
+main{max-width:1180px;margin:42px auto;padding:0 22px}.eyebrow{color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:1.6px;font-size:11px}
+h1{font-size:clamp(30px,5vw,48px);letter-spacing:-1.8px;margin:12px 0}p{color:var(--muted);line-height:1.65}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:30px}
+.card{background:linear-gradient(145deg,#15233a,#101a2a);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:140px}
+.card small{color:var(--muted)}.value{font-size:27px;font-weight:750;margin-top:18px}
+.status{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:var(--muted);font-size:12px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green)}
+.notice{margin-top:22px;padding:18px 20px;border:1px solid #29466b;background:#10223a;border-radius:14px;color:#c9dcf8}
+footer{max-width:1180px;margin:60px auto 30px;padding:0 22px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header><div class="brand">Meu Financeiro<span>.</span></div><div class="status"><i class="dot"></i> Nova versão 3.0</div></header>
+<main>
+<div class="eyebrow">Gestão financeira pessoal</div>
+<h1>Seu dinheiro, sob controle.</h1>
+<p>Uma nova base, mais segura e organizada, para acompanhar receitas, despesas, contas, cartões e metas financeiras.</p>
+<div class="grid">
+<section class="card"><small>Saldo total</small><div class="value">R$ 0,00</div></section>
+<section class="card"><small>Receitas do mês</small><div class="value">R$ 0,00</div></section>
+<section class="card"><small>Despesas do mês</small><div class="value">R$ 0,00</div></section>
+<section class="card"><small>Economia do mês</small><div class="value">R$ 0,00</div></section>
+</div>
+<div class="notice"><strong>Reconstrução iniciada.</strong><br>Esta versão é a base limpa da aplicação. Os módulos financeiros e o login serão ativados após a validação da infraestrutura.</div>
+</main>
+<footer>Meu Financeiro Pessoal · 2026 · Dados protegidos por autenticação.</footer>
+</body></html>
