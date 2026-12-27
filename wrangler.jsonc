@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "meu-financeiro-pessoal",
+  "name": "gestao-financeira-pessoal",
   "main": "./src/worker.ts",
   "compatibility_date": "2026-12-26",
   "compatibility_flags": [
