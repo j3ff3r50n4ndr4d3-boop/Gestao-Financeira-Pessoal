@@ -4,6 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1220">
 <title>Meu Financeiro Pessoal</title>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://unpkg.com/@supabase/supabase-js@2"></script>
 <style>
 :root{color-scheme:dark;--bg:#09111f;--panel:#111d30;--panel2:#15243a;--line:#263852;--text:#edf4ff;--muted:#9aabc2;--blue:#6aa6ff;--green:#35c995;--red:#ff7185;--gold:#f6c66a}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#1c3457,transparent 42%),var(--bg);color:var(--text);font:14px Inter,system-ui,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:11px 15px;background:var(--blue);color:#071326;font-weight:700}button.ghost{background:#1b2b43;color:var(--text);border:1px solid var(--line)}button.danger{background:#482432;color:#ffd9df}input,select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0b1728;color:var(--text);outline:none}input:focus,select:focus{border-color:var(--blue)}label{display:grid;gap:7px;color:var(--muted);font-size:12px}.muted{color:var(--muted)}.hidden{display:none!important}
@@ -28,6 +29,7 @@
 (()=> {
 const SUPABASE_URL='https://ucfcparnrvigkaookgib.supabase.co';
 const SUPABASE_KEY='sb_publishable_z48sdnCdrlFE2B6i39gwJQ_m9-hkpVK';
+if(!window.supabase?.createClient){document.getElementById('authError').textContent='Não foi possível carregar o serviço de autenticação. Atualize a página ou tente novamente em instantes.';throw new Error('Biblioteca Supabase indisponível nos dois provedores CDN.');}
 const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=id=>document.getElementById(id);
 const defaults=()=>({accounts:[],transactions:[],cards:[],debts:[],goals:[]});
